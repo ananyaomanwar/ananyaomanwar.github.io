@@ -22,3 +22,16 @@ h1, h2, h3, h4, h5, h6, .academic-list-page h1 { font-family: Georgia, "Times Ne
 .academic-record { margin: 0 0 1.5rem; min-width: 0; }
 .academic-list-page .academic-record-title { margin: 0 0 .3rem; font-family: inherit; font-size: 1rem; font-weight: 700; letter-spacing: normal; line-height: 1.7; }
 .academic-record-details p { margin: 0 0 .25rem; }
+
+/* Publication typography: clear title, author, and venue hierarchy. */
+.publications-page .academic-record-list { margin-top: 2rem; }
+.publications-page .academic-record { margin: 0; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.publications-page .academic-record:first-child { padding-top: 0; }
+.publications-page .academic-record:last-child { border-bottom: 0; padding-bottom: 0; }
+.publications-page .academic-record-title { max-width: 76ch; margin: 0 0 .5rem; font-family: Georgia, "Times New Roman", serif; font-size: 1.2rem; font-weight: 600; line-height: 1.45; letter-spacing: normal; }
+.publications-page .publication-authors { margin: 0 0 .2rem; font-size: 1rem; font-weight: 400; line-height: 1.6; color: var(--ink); }
+.publications-page .publication-venue { margin: 0 0 .5rem; font-size: .9375rem; font-weight: 400; line-height: 1.6; color: var(--ink-soft); }
+.publications-page .inline-link { display: inline-block; font-size: .875rem; line-height: 1.6; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 640px) {
+ .publications-page .academic-record-title { font-size: 1.125rem; }
+}
